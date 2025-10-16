@@ -1,0 +1,2321 @@
+{
+  "items": [
+    {
+      "npi": "1043602618",
+      "pharmacy": {
+        "npi": "1043602618",
+        "name": "LAND O' LAKES PHARMACY",
+        "brand": "LAND O' LAKES",
+        "phone": "18138037303",
+        "address": "7040 LAND O LAKES BLVD UNIT 102, LAND O LAKES, FL, 34638",
+        "logo": "",
+        "latlng": [28.2603, -82.4738],
+        "zip": "34638",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 2.597229699651249
+      },
+      "brand": "LAND O' LAKES",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1043602618",
+          "price": 17,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610312"
+            },
+            "provider": "axerx_integrityrx"
+          }
+        },
+        {
+          "npi": "1043602618",
+          "price": 17.34,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "023534"
+            },
+            "provider": "axerx_piraterx"
+          }
+        },
+        {
+          "npi": "1043602618",
+          "price": 21.44,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610711"
+            },
+            "provider": "axerx_slashrx"
+          }
+        },
+        {
+          "npi": "1043602618",
+          "price": 21.86,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610186"
+            },
+            "provider": "axerx_aboverx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1043602618",
+          "name": "LAND O' LAKES PHARMACY",
+          "brand": "LAND O' LAKES",
+          "phone": "18138037303",
+          "address": "7040 LAND O LAKES BLVD UNIT 102, LAND O LAKES, FL, 34638",
+          "logo": "",
+          "latlng": [28.2603, -82.4738],
+          "zip": "34638",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 2.597229699651249
+        }
+      ],
+      "retail": null,
+      "providers": [
+        "axerx_integrityrx",
+        "axerx_piraterx",
+        "axerx_slashrx",
+        "axerx_aboverx"
+      ]
+    },
+    {
+      "npi": "1649408279",
+      "pharmacy": {
+        "npi": "1649408279",
+        "name": "WALGREENS",
+        "brand": "WALGREENS",
+        "phone": "18135284093",
+        "address": "7827 LAND O LAKES BLVD, LAND O LAKES, FL, 34638",
+        "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+        "latlng": [28.2733, -82.4826],
+        "zip": "34638",
+        "is_top": true,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 3.132747547242659
+      },
+      "brand": "WALGREENS",
+      "is_top": true,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1649408279",
+          "price": 17.01,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "023534"
+            },
+            "provider": "axerx_piraterx"
+          }
+        },
+        {
+          "npi": "1073528196",
+          "price": 17.01,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "023534"
+            },
+            "provider": "axerx_piraterx"
+          }
+        },
+        {
+          "npi": "1649408279",
+          "price": 17.01,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "welldynerx": {
+              "plan_id": "RWTWDRXDFR"
+            },
+            "provider": "welldynerx"
+          }
+        },
+        {
+          "npi": "1649408279",
+          "price": 20.63,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610312"
+            },
+            "provider": "axerx_integrityrx"
+          }
+        },
+        {
+          "npi": "1073528196",
+          "price": 20.63,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610312"
+            },
+            "provider": "axerx_integrityrx"
+          }
+        },
+        {
+          "npi": "1649408279",
+          "price": 22.69,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610186"
+            },
+            "provider": "axerx_aboverx"
+          }
+        },
+        {
+          "npi": "1073528196",
+          "price": 22.69,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610186"
+            },
+            "provider": "axerx_aboverx"
+          }
+        },
+        {
+          "npi": "1649408279",
+          "price": 24.25,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1215730015",
+          "price": 24.25,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1073528196",
+          "price": 24.25,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1649408279",
+          "ndc": "00071015523",
+          "price": 24.66,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1046704",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1215730015",
+          "ndc": "00071015523",
+          "price": 24.66,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5761158",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1073528196",
+          "ndc": "00071015523",
+          "price": 24.66,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1058230",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1629209358",
+          "ndc": "00071015523",
+          "price": 24.66,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1047720",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1154336451",
+          "ndc": "00071015523",
+          "price": 24.66,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1068560",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1942215132",
+          "ndc": "00071015523",
+          "price": 24.66,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1012537",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1992710149",
+          "ndc": "00071015523",
+          "price": 24.66,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1087281",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1740296128",
+          "ndc": "00071015523",
+          "price": 24.66,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1050032",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1649408279",
+          "price": 26.42,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610711"
+            },
+            "provider": "axerx_slashrx"
+          }
+        },
+        {
+          "npi": "1073528196",
+          "price": 26.42,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610711"
+            },
+            "provider": "axerx_slashrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1649408279",
+          "name": "WALGREENS",
+          "brand": "WALGREENS",
+          "phone": "18135284093",
+          "address": "7827 LAND O LAKES BLVD, LAND O LAKES, FL, 34638",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+          "latlng": [28.2733, -82.4826],
+          "zip": "34638",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 3.132747547242659
+        },
+        {
+          "npi": "1215730015",
+          "name": "WALGREENS",
+          "phone": "8475272489",
+          "address": "2459 SUNLAKE BLVD, LUTZ, FL 335580000",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+          "latlng": [28.193, -82.5063],
+          "zip": "33601",
+          "brand": "WALGREENS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 6.173312067706211
+        },
+        {
+          "npi": "1073528196",
+          "name": "WALGREENS",
+          "brand": "WALGREENS",
+          "phone": "18139490464",
+          "address": "22829 STATE ROAD 54, LAND O LAKES, FL, 34639",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+          "latlng": [28.1867, -82.4385],
+          "zip": "34639",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 8.838576844689435
+        },
+        {
+          "npi": "1629209358",
+          "name": "WALGREENS",
+          "phone": "8133737799",
+          "address": "25201 WESLEY CHAPEL BLVD, LUTZ, FL 335597201",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+          "latlng": [28.1911, -82.3985],
+          "zip": "33559",
+          "brand": "WALGREENS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 11.462236758307982
+        },
+        {
+          "npi": "1154336451",
+          "name": "WALGREENS",
+          "phone": "8139482742",
+          "address": "18511 US HWY 41, LUTZ, FL 335494456",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+          "latlng": [28.1432, -82.4618],
+          "zip": "33549",
+          "brand": "WALGREENS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 12.109708304134273
+        },
+        {
+          "npi": "1942215132",
+          "name": "WALGREENS",
+          "phone": "8132692814",
+          "address": "3890 VAN DYKE RD, LUTZ, FL 335484800",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+          "latlng": [28.1273, -82.5014],
+          "zip": "33603",
+          "brand": "WALGREENS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 13.408677448503042
+        },
+        {
+          "npi": "1992710149",
+          "name": "WALGREENS",
+          "phone": "7273724885",
+          "address": "5432 LITTLE RD, NEW PORT RICHEY, FL 346551199",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+          "latlng": [28.2383, -82.6716],
+          "zip": "33601",
+          "brand": "WALGREENS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 17.214092383311232
+        },
+        {
+          "npi": "1740296128",
+          "name": "WALGREENS",
+          "phone": "7278628537",
+          "address": "9220 LITTLE RD, NEW PORT RICHEY, FL 346544222",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/walgreens-logo.svg",
+          "latlng": [28.2912, -82.675],
+          "zip": "33765",
+          "brand": "WALGREENS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 18.163192241375622
+        }
+      ],
+      "retail": null,
+      "providers": [
+        "axerx_piraterx",
+        "welldynerx",
+        "axerx_integrityrx",
+        "axerx_aboverx",
+        "needymeds",
+        "buzzrx",
+        "axerx_slashrx"
+      ]
+    },
+    {
+      "npi": "1407913841",
+      "pharmacy": {
+        "npi": "1407913841",
+        "name": "PUBLIX PHARMACY",
+        "brand": "PUBLIX",
+        "phone": "18139963348",
+        "address": "7830 LAND O LAKES BLVD, LAND O LAKES, FL, 34638",
+        "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+        "latlng": [28.2718, -82.4795],
+        "zip": "34638",
+        "is_top": true,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 3.130033620290434
+      },
+      "brand": "PUBLIX",
+      "is_top": true,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1407913841",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1024126",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1871748970",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1039583",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1497051270",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5703827",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1578123287",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5741788",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1730129149",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1094060",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1154360022",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1098931",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1295193498",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5729908",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1275572224",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1095288",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1497494496",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5751688",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1982644365",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1074739",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1447291943",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1082647",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1275572232",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1096519",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1063451938",
+          "ndc": "58151015577",
+          "price": 18.95,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1098943",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1407913841",
+          "price": 20.77,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610312"
+            },
+            "provider": "axerx_integrityrx"
+          }
+        },
+        {
+          "npi": "1154360022",
+          "price": 20.77,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610312"
+            },
+            "provider": "axerx_integrityrx"
+          }
+        },
+        {
+          "npi": "1407913841",
+          "price": 23.52,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610711"
+            },
+            "provider": "axerx_slashrx"
+          }
+        },
+        {
+          "npi": "1154360022",
+          "price": 23.52,
+          "quantity": 1,
+          "ndc": "58151015577",
+          "extra": {
+            "axerx": {
+              "type": "610711"
+            },
+            "provider": "axerx_slashrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1407913841",
+          "name": "PUBLIX PHARMACY",
+          "brand": "PUBLIX",
+          "phone": "18139963348",
+          "address": "7830 LAND O LAKES BLVD, LAND O LAKES, FL, 34638",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.2718, -82.4795],
+          "zip": "34638",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 3.130033620290434
+        },
+        {
+          "npi": "1871748970",
+          "name": "PUBLIX PHARMACY",
+          "phone": "8139498416",
+          "address": "18901 STATE RD. 54, LUTZ, FL 33558",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.1951, -82.5029],
+          "zip": "33601",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 5.896626037553242
+        },
+        {
+          "npi": "1154360022",
+          "name": "PUBLIX PHARMACY",
+          "brand": "PUBLIX",
+          "phone": "18139489910",
+          "address": "2121 COLLIER PKWY, LAND O LAKES, FL, 34639",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.188, -82.4384],
+          "zip": "34639",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 8.734279243318307
+        },
+        {
+          "npi": "1275572224",
+          "name": "PUBLIX PHARMACY",
+          "phone": "8139493292",
+          "address": "19221 N DALE MABRY HWY, LUTZ, FL 33548",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.1565, -82.4812],
+          "zip": "33548",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 10.257959160199908
+        },
+        {
+          "npi": "1578123287",
+          "name": "PUBLIX PHARMACY",
+          "phone": "8133453917",
+          "address": "13589 STATE ROAD 54, ODESSA, FL 335563527",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.1963, -82.5907],
+          "zip": "33601",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 10.886586943234674
+        },
+        {
+          "npi": "1497494496",
+          "name": "PUBLIX PHARMACY",
+          "phone": "8636881188",
+          "address": "2801 E. COUNTY LINE ROAD, ATTN: PHARMACY, LUTZ, FL 33559",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.1703, -82.427],
+          "zip": "33559",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 10.965497277328415
+        },
+        {
+          "npi": "1497051270",
+          "name": "PUBLIX PHARMACY",
+          "phone": "7278560602",
+          "address": "14851 STATE ROAD 52, HUDSON, FL 34669",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.331, -82.5699],
+          "zip": "33601",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 11.73301060528408
+        },
+        {
+          "npi": "1295193498",
+          "name": "PUBLIX PHARMACY",
+          "phone": "7273769490",
+          "address": "12500 STATE ROAD 54, ODESSA, FL 33556",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.1903, -82.6087],
+          "zip": "33601",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 12.742762938481311
+        },
+        {
+          "npi": "1982644365",
+          "name": "PUBLIX PHARMACY",
+          "phone": "8132645993",
+          "address": "3939 VAN DYKE RD, LUTZ, FL 33558",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.1296, -82.504],
+          "zip": "33603",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 13.165453080865266
+        },
+        {
+          "npi": "1730129149",
+          "name": "PUBLIX PHARMACY",
+          "phone": "7278483445",
+          "address": "11400 RIDGE ROAD, NEW PORT RICHEY, FL 34654",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.2734, -82.6279],
+          "zip": "33601",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 13.209175821756713
+        },
+        {
+          "npi": "1447291943",
+          "name": "PUBLIX PHARMACY",
+          "phone": "7273755383",
+          "address": "5324 LITTLE ROAD, NEW PORT RICHEY, FL 34655",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.2374, -82.6682],
+          "zip": "33601",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 16.88830721469157
+        },
+        {
+          "npi": "1063451938",
+          "name": "PUBLIX PHARMACY",
+          "phone": "7273751609",
+          "address": "3100 LITTLE RD, TRINITY, FL 34655",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.205, -82.6647],
+          "zip": "33601",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 17.18063285328463
+        },
+        {
+          "npi": "1275572232",
+          "name": "PUBLIX PHARMACY",
+          "phone": "7278697919",
+          "address": "9850 LITTLE ROAD, NEW PORT RICHEY, FL 34654",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-publix.svg",
+          "latlng": [28.2984, -82.67],
+          "zip": "33601",
+          "brand": "PUBLIX",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 17.92600197643893
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx", "axerx_integrityrx", "axerx_slashrx"]
+    },
+    {
+      "npi": "1598158701",
+      "pharmacy": {
+        "npi": "1598158701",
+        "name": "CRESTMARK PHARMACY SERVICES, LLC",
+        "phone": "8134286963",
+        "address": "1860 HIGHLAND OAKS BLVD, LUTZ, FL 335597353",
+        "logo": "",
+        "latlng": [28.1845, -82.4243],
+        "zip": "33559",
+        "brand": "CRESTMARK SERVICES",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 9.958552967189789
+      },
+      "brand": "CRESTMARK SERVICES",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1598158701",
+          "ndc": "58151015577",
+          "price": 20.64,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5725342",
+              "range": [1, 83]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1598158701",
+          "price": 23.43,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1598158701",
+          "name": "CRESTMARK PHARMACY SERVICES, LLC",
+          "phone": "8134286963",
+          "address": "1860 HIGHLAND OAKS BLVD, LUTZ, FL 335597353",
+          "logo": "",
+          "latlng": [28.1845, -82.4243],
+          "zip": "33559",
+          "brand": "CRESTMARK SERVICES",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 9.958552967189789
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx", "needymeds"]
+    },
+    {
+      "npi": "1205060464",
+      "pharmacy": {
+        "npi": "1205060464",
+        "name": "AUM PHARMACY",
+        "brand": "AUM",
+        "phone": "18133886875",
+        "address": "2646 NARNIA WAY UNIT 101, LAND O LAKES, FL, 34638",
+        "logo": "",
+        "latlng": [28.1966, -82.4956],
+        "zip": "34638",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 5.693483735533424
+      },
+      "brand": "AUM",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1205060464",
+          "price": 20.95,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1205060464",
+          "ndc": "58151015577",
+          "price": 21.45,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1044914",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1205060464",
+          "name": "AUM PHARMACY",
+          "brand": "AUM",
+          "phone": "18133886875",
+          "address": "2646 NARNIA WAY UNIT 101, LAND O LAKES, FL, 34638",
+          "logo": "",
+          "latlng": [28.1966, -82.4956],
+          "zip": "34638",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 5.693483735533424
+        }
+      ],
+      "retail": null,
+      "providers": ["needymeds", "buzzrx"]
+    },
+    {
+      "npi": "1265017685",
+      "pharmacy": {
+        "npi": "1265017685",
+        "name": "HOLY TRINITY PHARMACY, LTC LLC",
+        "phone": "7273124384",
+        "address": "10900 STATE ROAD 54 , TRINITY, FL 346552267",
+        "logo": "",
+        "latlng": [28.1916, -82.6346],
+        "zip": "33601",
+        "brand": "HOLY TRINITY",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 14.93088077504043
+      },
+      "brand": "HOLY TRINITY",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1265017685",
+          "price": 20.97,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1265017685",
+          "ndc": "58151015577",
+          "price": 21.47,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5747057",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1497393524",
+          "price": 22.26,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1497393524",
+          "ndc": "58151015577",
+          "price": 22.76,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5743910",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1265017685",
+          "name": "HOLY TRINITY PHARMACY, LTC LLC",
+          "phone": "7273124384",
+          "address": "10900 STATE ROAD 54 , TRINITY, FL 346552267",
+          "logo": "",
+          "latlng": [28.1916, -82.6346],
+          "zip": "33601",
+          "brand": "HOLY TRINITY",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 14.93088077504043
+        },
+        {
+          "npi": "1497393524",
+          "name": "HOLY TRINITY PHARMACY LLC",
+          "phone": "7273124384",
+          "address": "10900 STATE ROAD 54 , TRINITY, FL 346552267",
+          "logo": "",
+          "latlng": [28.1916, -82.6346],
+          "zip": "33601",
+          "brand": "HOLY TRINITY",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 14.93088077504043
+        }
+      ],
+      "retail": null,
+      "providers": ["needymeds", "buzzrx"]
+    },
+    {
+      "npi": "1558691220",
+      "pharmacy": {
+        "npi": "1558691220",
+        "name": "LUTZ PHARMACY",
+        "phone": "8139484500",
+        "address": "1930 LAND O LAKES BLVD, STE 15, LUTZ, FL 335492924",
+        "logo": "",
+        "latlng": [28.1861, -82.466],
+        "zip": "34639",
+        "brand": "LUTZ",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 7.471639406395006
+      },
+      "brand": "LUTZ",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1558691220",
+          "price": 21.03,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1558691220",
+          "ndc": "58151015577",
+          "price": 21.53,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1053038",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1558691220",
+          "name": "LUTZ PHARMACY",
+          "phone": "8139484500",
+          "address": "1930 LAND O LAKES BLVD, STE 15, LUTZ, FL 335492924",
+          "logo": "",
+          "latlng": [28.1861, -82.466],
+          "zip": "34639",
+          "brand": "LUTZ",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 7.471639406395006
+        }
+      ],
+      "retail": null,
+      "providers": ["needymeds", "buzzrx"]
+    },
+    {
+      "npi": "1366770976",
+      "pharmacy": {
+        "npi": "1366770976",
+        "name": "INTEGRA RX",
+        "phone": "8134064929",
+        "address": "1825 COLLIER PKWY, LUTZ, FL 335498718",
+        "logo": "",
+        "latlng": [28.1836, -82.4385],
+        "zip": "33559",
+        "brand": "INTEGRA RX",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 9.106263643712987
+      },
+      "brand": "INTEGRA RX",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1366770976",
+          "price": 21.03,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1366770976",
+          "ndc": "58151015577",
+          "price": 21.53,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1051034",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1366770976",
+          "name": "INTEGRA RX",
+          "phone": "8134064929",
+          "address": "1825 COLLIER PKWY, LUTZ, FL 335498718",
+          "logo": "",
+          "latlng": [28.1836, -82.4385],
+          "zip": "33559",
+          "brand": "INTEGRA RX",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 9.106263643712987
+        }
+      ],
+      "retail": null,
+      "providers": ["needymeds", "buzzrx"]
+    },
+    {
+      "npi": "1811572407",
+      "pharmacy": {
+        "npi": "1811572407",
+        "name": "GREEN CARE PHARMACY",
+        "phone": "8133673752",
+        "address": "23388 STATE ROAD 54, SUITE#104, LUTZ, FL 33549",
+        "logo": "",
+        "latlng": [28.1854, -82.4294],
+        "zip": "33559",
+        "brand": "GREEN CARE",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 9.53848021245255
+      },
+      "brand": "GREEN CARE",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1811572407",
+          "price": 21.03,
+          "quantity": 1,
+          "ndc": "00071015523",
+          "extra": {
+            "provider": "needymeds"
+          }
+        },
+        {
+          "npi": "1811572407",
+          "ndc": "58151015577",
+          "price": 21.53,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5747336",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1811572407",
+          "name": "GREEN CARE PHARMACY",
+          "phone": "8133673752",
+          "address": "23388 STATE ROAD 54, SUITE#104, LUTZ, FL 33549",
+          "logo": "",
+          "latlng": [28.1854, -82.4294],
+          "zip": "33559",
+          "brand": "GREEN CARE",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 9.53848021245255
+        }
+      ],
+      "retail": null,
+      "providers": ["needymeds", "buzzrx"]
+    },
+    {
+      "npi": "1821083890",
+      "pharmacy": {
+        "npi": "1821083890",
+        "name": "HOMETOWN OLD COUNTRY PHARMACY INC",
+        "phone": "7278169770",
+        "address": "8534 RIDGE RD, NEW PORT RICHEY, FL 34654",
+        "logo": "",
+        "latlng": [28.2799, -82.6735],
+        "zip": "33765",
+        "brand": "HOMETOWN OLD COUNTRY",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 17.72743631659988
+      },
+      "brand": "HOMETOWN OLD COUNTRY",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1821083890",
+          "ndc": "58151015577",
+          "price": 21.45,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1013185",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1821083890",
+          "name": "HOMETOWN OLD COUNTRY PHARMACY INC",
+          "phone": "7278169770",
+          "address": "8534 RIDGE RD, NEW PORT RICHEY, FL 34654",
+          "logo": "",
+          "latlng": [28.2799, -82.6735],
+          "zip": "33765",
+          "brand": "HOMETOWN OLD COUNTRY",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 17.72743631659988
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1588556211",
+      "pharmacy": {
+        "npi": "1588556211",
+        "name": "ARUNS FAMILY PHARMACY - LTC",
+        "phone": "8139493200",
+        "address": "18474 N US HIGHWAY 41, LUTZ, FL 335494469",
+        "logo": "",
+        "latlng": [28.1418, -82.464],
+        "zip": "33549",
+        "brand": "ARUNS FAMILY -",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 12.201781207383853
+      },
+      "brand": "ARUNS FAMILY -",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1588556211",
+          "ndc": "58151015577",
+          "price": 21.47,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5762059",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1588556211",
+          "name": "ARUNS FAMILY PHARMACY - LTC",
+          "phone": "8139493200",
+          "address": "18474 N US HIGHWAY 41, LUTZ, FL 335494469",
+          "logo": "",
+          "latlng": [28.1418, -82.464],
+          "zip": "33549",
+          "brand": "ARUNS FAMILY -",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 12.201781207383853
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1942954086",
+      "pharmacy": {
+        "npi": "1942954086",
+        "name": "ENVISION PHARMACY",
+        "phone": "8133330750",
+        "address": "18125 N US HIGHWAY 41 , LUTZ, FL 335494498",
+        "logo": "",
+        "latlng": [28.1372, -82.4626],
+        "zip": "33549",
+        "brand": "ENVISION",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 12.731377725957735
+      },
+      "brand": "ENVISION",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1942954086",
+          "ndc": "58151015577",
+          "price": 21.47,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5750674",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1639666985",
+          "ndc": "58151015577",
+          "price": 22.67,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5737599",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1942954086",
+          "name": "ENVISION PHARMACY",
+          "phone": "8133330750",
+          "address": "18125 N US HIGHWAY 41 , LUTZ, FL 335494498",
+          "logo": "",
+          "latlng": [28.1372, -82.4626],
+          "zip": "33549",
+          "brand": "ENVISION",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 12.731377725957735
+        },
+        {
+          "npi": "1639666985",
+          "name": "ENVISION PHARMACY",
+          "phone": "8133330750",
+          "address": "18125 US HWY 41 NORTH , LUTZ, FL 33549",
+          "logo": "",
+          "latlng": [28.1372, -82.4626],
+          "zip": "33549",
+          "brand": "ENVISION",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 12.731377725957735
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1760070825",
+      "pharmacy": {
+        "npi": "1760070825",
+        "name": "LITTLEROADPHARMACY",
+        "phone": "7273725222",
+        "address": "4211 LITTLE RD # 4, NEW PORT RICHEY, FL 346551606",
+        "logo": "",
+        "latlng": [28.2204, -82.6666],
+        "zip": "33601",
+        "brand": "LITTLEROAD",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 16.969023016194416
+      },
+      "brand": "LITTLEROAD",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1760070825",
+          "ndc": "58151015577",
+          "price": 21.47,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5746295",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1760070825",
+          "name": "LITTLEROADPHARMACY",
+          "phone": "7273725222",
+          "address": "4211 LITTLE RD # 4, NEW PORT RICHEY, FL 346551606",
+          "logo": "",
+          "latlng": [28.2204, -82.6666],
+          "zip": "33601",
+          "brand": "LITTLEROAD",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 16.969023016194416
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1649832908",
+      "pharmacy": {
+        "npi": "1649832908",
+        "name": "TRUST PHARMACY",
+        "phone": "7272336400",
+        "address": "9340 LITTLE RD, NEW PORT RICHEY, FL 346543415",
+        "logo": "",
+        "latlng": [28.2929, -82.675],
+        "zip": "33765",
+        "brand": "TRUST",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 18.214194153624288
+      },
+      "brand": "TRUST",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1649832908",
+          "ndc": "58151015577",
+          "price": 21.47,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5741853",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1972093201",
+          "ndc": "58151015577",
+          "price": 22.76,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5739492",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1649832908",
+          "name": "TRUST PHARMACY",
+          "phone": "7272336400",
+          "address": "9340 LITTLE RD, NEW PORT RICHEY, FL 346543415",
+          "logo": "",
+          "latlng": [28.2929, -82.675],
+          "zip": "33765",
+          "brand": "TRUST",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 18.214194153624288
+        },
+        {
+          "npi": "1972093201",
+          "name": "TRUST PHARMACY",
+          "phone": "7272336400",
+          "address": "9340 LITTLE RD, NEW PORT RICHEY, FL 346543415",
+          "logo": "",
+          "latlng": [28.2929, -82.675],
+          "zip": "33765",
+          "brand": "TRUST",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 18.214194153624288
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1760202394",
+      "pharmacy": {
+        "npi": "1760202394",
+        "name": "THE LAKES PHARMACY",
+        "phone": "8137761277",
+        "address": "103 FLAGSHIP DR, LUTZ, FL 335495409",
+        "logo": "",
+        "latlng": [28.1388, -82.4626],
+        "zip": "33549",
+        "brand": "LAKES",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 12.559597609275816
+      },
+      "brand": "LAKES",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1760202394",
+          "ndc": "58151015577",
+          "price": 21.5,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5759761",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1760202394",
+          "name": "THE LAKES PHARMACY",
+          "phone": "8137761277",
+          "address": "103 FLAGSHIP DR, LUTZ, FL 335495409",
+          "logo": "",
+          "latlng": [28.1388, -82.4626],
+          "zip": "33549",
+          "brand": "LAKES",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 12.559597609275816
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1497892871",
+      "pharmacy": {
+        "npi": "1497892871",
+        "name": "RX EXPRESS PHARMACY",
+        "phone": "8139484321",
+        "address": "24718 STATE ROAD 54, LUTZ, FL 33559",
+        "logo": "",
+        "latlng": [28.1852, -82.4073],
+        "zip": "33559",
+        "brand": "RX EXPRESS",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 11.150169249084648
+      },
+      "brand": "RX EXPRESS",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1497892871",
+          "ndc": "58151015577",
+          "price": 21.53,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1094743",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1497892871",
+          "name": "RX EXPRESS PHARMACY",
+          "phone": "8139484321",
+          "address": "24718 STATE ROAD 54, LUTZ, FL 33559",
+          "logo": "",
+          "latlng": [28.1852, -82.4073],
+          "zip": "33559",
+          "brand": "RX EXPRESS",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 11.150169249084648
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1669176970",
+      "pharmacy": {
+        "npi": "1669176970",
+        "name": "ARUNS FAMILY PHARMACY",
+        "phone": "8139493200",
+        "address": "18474 N US HIGHWAY 41, LUTZ, FL 335494469",
+        "logo": "",
+        "latlng": [28.1418, -82.464],
+        "zip": "33549",
+        "brand": "ARUNS FAMILY",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 12.201781207383853
+      },
+      "brand": "ARUNS FAMILY",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1669176970",
+          "ndc": "58151015577",
+          "price": 21.53,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5754797",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1669176970",
+          "name": "ARUNS FAMILY PHARMACY",
+          "phone": "8139493200",
+          "address": "18474 N US HIGHWAY 41, LUTZ, FL 335494469",
+          "logo": "",
+          "latlng": [28.1418, -82.464],
+          "zip": "33549",
+          "brand": "ARUNS FAMILY",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 12.201781207383853
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1053834267",
+      "pharmacy": {
+        "npi": "1053834267",
+        "name": "BE WELL PHARMACY",
+        "phone": "7273725600",
+        "address": "5429 LITTLE RD, NEW PORT RICHEY, FL 346551107",
+        "logo": "",
+        "latlng": [28.2369, -82.6713],
+        "zip": "33601",
+        "brand": "BE WELL",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 17.19514434023625
+      },
+      "brand": "BE WELL",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1053834267",
+          "ndc": "58151015577",
+          "price": 21.53,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5735191",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1053834267",
+          "name": "BE WELL PHARMACY",
+          "phone": "7273725600",
+          "address": "5429 LITTLE RD, NEW PORT RICHEY, FL 346551107",
+          "logo": "",
+          "latlng": [28.2369, -82.6713],
+          "zip": "33601",
+          "brand": "BE WELL",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 17.19514434023625
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1467652024",
+      "pharmacy": {
+        "npi": "1467652024",
+        "name": "THE MEDICINE SHOPPE PHARMACY",
+        "phone": "7273752502",
+        "address": "4102 LITTLE ROAD, TRINITY, FL 34655",
+        "logo": "",
+        "latlng": [28.2187, -82.6646],
+        "zip": "33601",
+        "brand": "MEDICINE SHOPPE",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 16.811800149690942
+      },
+      "brand": "MEDICINE SHOPPE",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1467652024",
+          "ndc": "58151015577",
+          "price": 22.58,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1027843",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1467652024",
+          "name": "THE MEDICINE SHOPPE PHARMACY",
+          "phone": "7273752502",
+          "address": "4102 LITTLE ROAD, TRINITY, FL 34655",
+          "logo": "",
+          "latlng": [28.2187, -82.6646],
+          "zip": "33601",
+          "brand": "MEDICINE SHOPPE",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 16.811800149690942
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1578814539",
+      "pharmacy": {
+        "npi": "1578814539",
+        "name": "LITTLE ROAD PHARMACY",
+        "phone": "7273725222",
+        "address": "4211 LITTLE ROAD, UNIT # 4, NEW PORT RICHEY, FL 34655",
+        "logo": "",
+        "latlng": [28.2204, -82.6666],
+        "zip": "33601",
+        "brand": "LITTLE ROAD",
+        "is_top": false,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 16.969023016194416
+      },
+      "brand": "LITTLE ROAD",
+      "is_top": false,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1578814539",
+          "ndc": "58151015577",
+          "price": 22.76,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5712016",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1578814539",
+          "name": "LITTLE ROAD PHARMACY",
+          "phone": "7273725222",
+          "address": "4211 LITTLE ROAD, UNIT # 4, NEW PORT RICHEY, FL 34655",
+          "logo": "",
+          "latlng": [28.2204, -82.6666],
+          "zip": "33601",
+          "brand": "LITTLE ROAD",
+          "is_top": false,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 16.969023016194416
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1760400618",
+      "pharmacy": {
+        "npi": "1760400618",
+        "name": "WALMART PHARMACY",
+        "phone": "8139493664",
+        "address": "1575 LAND O. LAKES BLVD, LUTZ, FL 335492930",
+        "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-walmart.svg",
+        "latlng": [28.1796, -82.4673],
+        "zip": "33549",
+        "brand": "WALMART",
+        "is_top": true,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 8.09494297819488
+      },
+      "brand": "WALMART",
+      "is_top": true,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1760400618",
+          "ndc": "00071015523",
+          "price": 28.1,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1054977",
+              "range": [1, 60]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1679977540",
+          "ndc": "00071015523",
+          "price": 28.1,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5723603",
+              "range": [1, 60]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1154348522",
+          "ndc": "00071015523",
+          "price": 28.1,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1055626",
+              "range": [1, 60]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1760400618",
+          "name": "WALMART PHARMACY",
+          "phone": "8139493664",
+          "address": "1575 LAND O. LAKES BLVD, LUTZ, FL 335492930",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-walmart.svg",
+          "latlng": [28.1796, -82.4673],
+          "zip": "33549",
+          "brand": "WALMART",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 8.09494297819488
+        },
+        {
+          "npi": "1154348522",
+          "name": "WALMART PHARMACY",
+          "phone": "7273765545",
+          "address": "8745 STATE ROAD 54, NEW PORT RICHEY, FL 34655",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-walmart.svg",
+          "latlng": [28.2074, -82.6683],
+          "zip": "33601",
+          "brand": "WALMART",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 17.449017669203364
+        },
+        {
+          "npi": "1679977540",
+          "name": "WALMART PHARMACY",
+          "phone": "7272645224",
+          "address": "8745 LITTLE RD, NEW PORT RICHEY, FL 346544947",
+          "logo": "https://api.glichealth.com/assets/images/pharmacy/logo-color-walmart.svg",
+          "latlng": [28.2837, -82.6768],
+          "zip": "33765",
+          "brand": "WALMART",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 18.132136871499476
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    },
+    {
+      "npi": "1184238321",
+      "pharmacy": {
+        "npi": "1184238321",
+        "name": "CVS PHARMACY",
+        "phone": "4017651500",
+        "address": "15996 PRESERVE MARKETPLACE BLVD, ODESSA, FL 335565513",
+        "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/logo-color-cvs.svg",
+        "latlng": [28.1873, -82.5515],
+        "zip": "33601",
+        "brand": "CVS",
+        "is_top": true,
+        "transfer": null,
+        "is_partner": false,
+        "distance": 8.637974292413897
+      },
+      "brand": "CVS",
+      "is_top": true,
+      "is_partner": false,
+      "prices": [
+        {
+          "npi": "1184238321",
+          "ndc": "58151015577",
+          "price": 30.71,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "5745471",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1801990783",
+          "ndc": "58151015577",
+          "price": 30.71,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1006469",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1487848560",
+          "ndc": "00071015523",
+          "price": 30.71,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1028302",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1649425448",
+          "ndc": "58151015577",
+          "price": 30.71,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1040093",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1215124292",
+          "ndc": "58151015577",
+          "price": 30.71,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1029176",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        },
+        {
+          "npi": "1962424564",
+          "ndc": "00071015523",
+          "price": 30.71,
+          "quantity": 1,
+          "retail": null,
+          "extra": {
+            "buzzrx": {
+              "ncpdpip": "1007411",
+              "range": [1, 99999]
+            },
+            "provider": "buzzrx"
+          }
+        }
+      ],
+      "pharmacies": [
+        {
+          "npi": "1801990783",
+          "name": "CVS PHARMACY",
+          "phone": "8139493641",
+          "address": "2322 LAND O LAKES BLVD, LUTZ, FL 33549",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/logo-color-cvs.svg",
+          "latlng": [28.1911, -82.4652],
+          "zip": "34639",
+          "brand": "CVS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 6.998236909395372
+        },
+        {
+          "npi": "1184238321",
+          "name": "CVS PHARMACY",
+          "phone": "4017651500",
+          "address": "15996 PRESERVE MARKETPLACE BLVD, ODESSA, FL 335565513",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/logo-color-cvs.svg",
+          "latlng": [28.1873, -82.5515],
+          "zip": "33601",
+          "brand": "CVS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 8.637974292413897
+        },
+        {
+          "npi": "1487848560",
+          "name": "CVS PHARMACY",
+          "phone": "8134352934",
+          "address": "1040 DALE MABRY HWY, LUTZ, FL 33548",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/logo-color-cvs.svg",
+          "latlng": [28.1733, -82.4697],
+          "zip": "33548",
+          "brand": "CVS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 8.681452122693129
+        },
+        {
+          "npi": "1215124292",
+          "name": "CVS PHARMACY",
+          "phone": "8139733786",
+          "address": "5606 POST OAK BLVD, WESLEY CHAPEL, FL 33544",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/logo-color-cvs.svg",
+          "latlng": [28.2383, -82.3675],
+          "zip": "33543",
+          "brand": "CVS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 12.651239411763425
+        },
+        {
+          "npi": "1649425448",
+          "name": "CVS PHARMACY",
+          "phone": "7273729030",
+          "address": "10925 STATE ROAD 54, NEW PORT RICHEY, FL 34655",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/logo-color-cvs.svg",
+          "latlng": [28.1937, -82.6342],
+          "zip": "33601",
+          "brand": "CVS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 14.798726685116385
+        },
+        {
+          "npi": "1962424564",
+          "name": "CVS PHARMACY",
+          "phone": "7273765466",
+          "address": "2900 LITTLE RD, TRINITY, FL 34655",
+          "logo": "https://static-singlecare.s3.amazonaws.com/content/images/pharmacy/logo-color-cvs.svg",
+          "latlng": [28.201, -82.6638],
+          "zip": "33601",
+          "brand": "CVS",
+          "is_top": true,
+          "transfer": null,
+          "is_partner": false,
+          "distance": 17.225334422116955
+        }
+      ],
+      "retail": null,
+      "providers": ["buzzrx"]
+    }
+  ],
+  "pharmacies_brands": [
+    "PUBLIX",
+    "WALGREENS",
+    "AUM",
+    "LAND O' LAKES",
+    "CVS",
+    "LUTZ",
+    "WALMART",
+    "INTEGRA RX",
+    "GREEN CARE",
+    "CRESTMARK SERVICES",
+    "HOLY TRINITY",
+    "RX EXPRESS",
+    "ARUNS FAMILY",
+    "ARUNS FAMILY -",
+    "LAKES",
+    "ENVISION",
+    "MEDICINE SHOPPE",
+    "LITTLEROAD",
+    "LITTLE ROAD",
+    "BE WELL",
+    "HOMETOWN OLD COUNTRY",
+    "TRUST"
+  ]
+}
